@@ -1,0 +1,12 @@
+.card-container {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  flex-basis: 200px;
+  background-color: #ffffff;
+  border: none;
+  text-align: center;
+}
