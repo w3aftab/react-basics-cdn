@@ -10,3 +10,6 @@
   border: none;
   text-align: center;
 }
+button {
+  margin-inline-end: 1em;
+}

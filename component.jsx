@@ -1,4 +1,16 @@
-const Card = ({ name, description, priceCents, image }) => {
+const MyButton = ({ stock }) => {
+  const [count, setCount] = React.useState(0);
+
+  const handleClick = () => {
+    if (count < stock) {
+      setCount(count + 1);
+    }
+  };
+
+  return <button onClick={handleClick}>{count}</button>;
+};
+
+const Card = ({ name, description, priceCents, image, stock }) => {
   const [hasLike, setHasLike] = React.useState(false);
   return (
     <article className="card">
@@ -8,6 +20,7 @@ const Card = ({ name, description, priceCents, image }) => {
       <button onClick={() => setHasLike(!hasLike)}>
         {hasLike ? "Liked" : "Like"}
       </button>
+      <MyButton stock={stock} />
     </article>
   );
 };

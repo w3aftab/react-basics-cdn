@@ -1,40 +1,3 @@
-const cardProps = [
-  {
-    title: "First Card",
-    para: "I am the 1st paragraph.",
-  },
-  {
-    title: "Second Card",
-    para: "I am the 2nd paragraph.",
-  },
-  {
-    title: "Third Card",
-    para: "I am the 3rd paragraph.",
-  },
-  {
-    title: "Fourth Card",
-    para: "I am the 4th paragraph.",
-  },
-];
-/*
-const getProducts = async (fn) => {
-  try {
-    const response = await fetch(
-      "https://w3aftab.github.io/json-api/products.json",
-    );
-    if (!response.ok)
-      throw new Error(`HTTP network error! Status: ${response.status}`);
-    const data = await response.json();
-    fn(data);
-    // console.log(data);
-  } catch (error) {
-    console.log(error);
-  } finally {
-    console.log("Response Completed");
-  }
-};
-*/
-
 const products = [
   {
     id: "e43638ce-6aa0-4b85-b27f-e1d07eb678c6",
@@ -47,6 +10,7 @@ const products = [
     },
     priceCents: 1090,
     keywords: ["socks", "sports", "apparel"],
+    stock: 10,
   },
   {
     id: "15b6fc6f-327a-4ec4-896f-486349e85a3d",
@@ -59,6 +23,7 @@ const products = [
     },
     priceCents: 2095,
     keywords: ["sports", "basketballs"],
+    stock: 5,
   },
   {
     id: "83d4ca15-0f35-48f5-b7a3-1ea210004f2e",
@@ -71,6 +36,7 @@ const products = [
     },
     priceCents: 799,
     keywords: ["tshirts", "apparel", "mens"],
+    stock: 20,
   },
   {
     id: "54e0eccd-8f36-462b-b68a-8182611d9add",
@@ -83,6 +49,7 @@ const products = [
     },
     priceCents: 1899,
     keywords: ["toaster", "kitchen", "appliances"],
+    stock: 4,
   },
   {
     id: "3ebe75dc-64d2-4137-8860-1f5a963e534b",
@@ -95,6 +62,7 @@ const products = [
     },
     priceCents: 2067,
     keywords: ["plates", "kitchen", "dining"],
+    stock: 8,
   },
   {
     id: "8c9c52b5-5a19-4bcb-a5d1-158a74287c53",
@@ -107,6 +75,7 @@ const products = [
     },
     priceCents: 3499,
     keywords: ["kitchen", "cookware"],
+    stock: 22,
   },
   {
     id: "dd82ca78-a18b-4e2a-9250-31e67412f98d",
@@ -119,6 +88,7 @@ const products = [
     },
     priceCents: 2400,
     keywords: ["hoodies", "sweaters", "apparel"],
+    stock: 16,
   },
   {
     id: "77919bbe-0e56-475b-adde-4f24dfed3a04",
@@ -131,6 +101,7 @@ const products = [
     },
     priceCents: 3599,
     keywords: ["bathroom", "washroom", "restroom", "towels", "bath towels"],
+    stock: 12,
   },
   {
     id: "3fdfe8d6-9a15-4979-b459-585b0d0545b9",
@@ -143,6 +114,7 @@ const products = [
     },
     priceCents: 2899,
     keywords: ["bathroom", "cleaning"],
+    stock: 25,
   },
   {
     id: "58b4fc92-e98c-42aa-8c55-b6b79996769a",
@@ -155,7 +127,15 @@ const products = [
     },
     priceCents: 3390,
     keywords: ["shoes", "running shoes", "footwear"],
+    stock: 10,
   },
 ];
 
-console.log(products);
+[
+  { category: "Fruits", price: "$1", stocked: true, name: "Apple" },
+  { category: "Fruits", price: "$1", stocked: true, name: "Dragonfruit" },
+  { category: "Fruits", price: "$2", stocked: false, name: "Passionfruit" },
+  { category: "Vegetables", price: "$2", stocked: true, name: "Spinach" },
+  { category: "Vegetables", price: "$4", stocked: false, name: "Pumpkin" },
+  { category: "Vegetables", price: "$1", stocked: true, name: "Peas" },
+];
